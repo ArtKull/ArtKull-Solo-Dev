@@ -140,12 +140,12 @@ test('index.html: JSON-LD с ProfessionalService, Person и тремя Service',
 
 test('privacy.html: noindex, canonical, description и унифицированные ссылки', () => {
   const h = privacyHtml()
-  assert.match(h, /<meta name="robots" content="noindex, follow">/)
+  assert.match(h, /<meta name="robots" content="noindex, follow"\s*\/?>/)
   assert.match(
     h,
-    /<link rel="canonical" href="https:\/\/artkull\.ru\/privacy\.html">/
+    /<link rel="canonical" href="https:\/\/artkull\.ru\/privacy\.html"\s*\/?>/
   )
-  assert.match(h, /<meta name="description"/)
+  assert.match(h, /<meta\s+name="description"/)
   assert.match(h, /href="https:\/\/artkull\.ru\/privacy\.html"/)
   assert.doesNotMatch(h, /href="[^"]*\/privacy(?!\.html)"/, 'ссылка без .html не остаётся')
 })
