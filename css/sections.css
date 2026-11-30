@@ -41,15 +41,14 @@
 .profile { display: flex; flex-direction: column; gap: var(--space-4); }
 .profile__head { display: flex; align-items: center; gap: var(--space-3); }
 .profile__avatar {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 48px;
   height: 48px;
   flex: none;
+  border: 2px solid var(--accent);
   border-radius: var(--radius-el);
-  background: var(--grad-accent);
-  color: #fff;
-  font-weight: 700;
+  background: var(--surface-2);
+  object-fit: cover;
 }
 .profile__name { font-weight: 600; }
 .profile__role { font-size: 14px; color: var(--text-muted); }

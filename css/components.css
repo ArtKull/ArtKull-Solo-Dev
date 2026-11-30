@@ -184,6 +184,23 @@
   text-transform: uppercase;
   color: var(--text-muted);
 }
+.widget__profile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.widget__avatar {
+  display: block;
+  width: 64px;
+  height: 64px;
+  flex: none;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-el);
+  object-fit: cover;
+}
+.widget__name { font-size: 18px; font-weight: 600; line-height: 1.3; }
+.widget__role { font-size: 14px; color: var(--text-muted); }
 .widget__grid {
   position: relative;
   display: grid;
